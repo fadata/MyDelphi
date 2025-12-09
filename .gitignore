@@ -1,0 +1,37 @@
+# Delphi / RAD Studio
+*.dcu
+*.dcp
+*.bpl
+*.dcpil
+*.drc
+*.map
+*.dres
+*.rsm
+*.deployproj
+*.stat
+
+# IDE & cache
+*.identcache
+*.local
+*.tvsconfig
+*.dproj.local
+
+# Build outputs
+Win32/
+Win64/
+OSX64/
+Android/
+iOSDevice64/
+__history/
+__recovery/
+
+# Executables & logs
+*.exe
+*.dll
+*.bpi
+*.obj
+*.log
+
+# Third-party tmp
+*.tmp
+*.bak
